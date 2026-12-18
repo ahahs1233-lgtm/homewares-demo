@@ -1,0 +1,6 @@
+{
+  "name": "ديار — متجر أدوات منزلية",
+  "description": "تطبيق ديار لمحلات الأدوات المنزلية — تجربة تسوق عربية عصرية للأدوات المنزلية والديكور (نموذج تجريبي)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
